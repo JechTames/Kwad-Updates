@@ -6,7 +6,7 @@ repo นี้เก็บเฉพาะตัวแอปและข้อม
 
 ## ติดตั้ง
 
-1. ดาวน์โหลด [Kwad-10.zip](https://github.com/JechTames/Kwad-Updates/raw/main/Kwad-10.zip) แล้วดับเบิลคลิกเพื่อแตกไฟล์
+1. ดาวน์โหลด [Kwad-14.zip](https://github.com/JechTames/Kwad-Updates/raw/main/Kwad-14.zip) แล้วดับเบิลคลิกเพื่อแตกไฟล์
 2. ลาก `Kwad.app` ไปไว้ใน Applications
 3. เปิดครั้งแรก macOS จะเตือนเพราะแอปยังไม่ได้ผ่านการรับรองจาก Apple ให้ไปที่ System Settings > Privacy & Security แล้วกด **Open Anyway**
 

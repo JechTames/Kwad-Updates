@@ -5,22 +5,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Kwad</title>
     <sparkle:bundleIdentifier>com.jechtames.kwad</sparkle:bundleIdentifier>
     <item>
-      <title>Kwad 1.0 Beta 10</title>
-      <sparkle:version>10</sparkle:version>
-      <sparkle:shortVersionString>1.0 Beta 10</sparkle:shortVersionString>
+      <title>Kwad 1.0 Beta 14</title>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.0 Beta 14</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <pubDate>Sun, 27 Dec 2026 08:22:05 -0000</pubDate>
-      <description xml:lang="en" sparkle:format="markdown">- **Battery health** now appears as a large battery on the Overview page, with its charge cycles.
-- The Mac Health label is easier to see.
-- The Quick Clean card is centered and has a new look.</description>
-      <description xml:lang="th" sparkle:format="markdown">- **สุขภาพแบตเตอรี่** แสดงเป็นภาพแบตเตอรี่ใหญ่ในหน้าภาพรวม พร้อมจำนวนรอบที่ชาร์จ
-- ป้ายสุขภาพเครื่องเห็นชัดขึ้น
-- การ์ดล้างด่วนจัดกึ่งกลางและดูสวยขึ้น</description>
-      <enclosure url="https://raw.githubusercontent.com/JechTames/Kwad-Updates/main/Kwad-10.zip" sparkle:edSignature="kpviLGWP0WYgV3DdrWoQDJElXtUSWH/jZQV6sglmbu16qLtrg7LaGdaTvIOp7JBicIb2V1/WKmxiyn1pA13DBg==" length="2885914" type="application/octet-stream"></enclosure>
+      <pubDate>Sun, 27 Dec 2026 09:37:29 -0000</pubDate>
+      <description xml:lang="en" sparkle:format="markdown">- **Battery and Mac Health are now separate cards** in the top row of the Overview page.
+- **The sidebar now responds to the pointer.** Items light up when you point at them, darken when pressed, and the highlight slides to the one you choose.
+- **The menu cards on the Overview page now follow the sidebar order.**
+- **New icon joining ก and K.** It follows the light, dark and tinted icon styles in macOS.</description>
+      <description xml:lang="th" sparkle:format="markdown">- **แยกการ์ดแบตเตอรี่ออกจากสุขภาพเครื่อง** แถวบนของหน้าภาพรวมมี 3 การ์ด
+- **เมนูแถบซ้ายตอบสนองเมาส์** ชี้แล้วขึ้นสี กดแล้วสีเข้มขึ้น และแถบสีเลื่อนตามเมนูที่เลือก
+- **การ์ดเมนูในหน้าภาพรวมเรียงตรงกับเมนูแถบซ้าย**
+- **ไอคอนใหม่ ก รวมกับ K** เปลี่ยนตามโหมดสว่าง มืด และสีของ macOS</description>
+      <enclosure url="https://raw.githubusercontent.com/JechTames/Kwad-Updates/main/Kwad-14.zip" sparkle:edSignature="72HRoqEzXe7qlqgj53HeAYiOaNsciBu+Ok5cuzlMky2kMI8jRkbwUAXdUTUI6dm4NXkApLXrfQZEFlUfdaPvDw==" length="5449594" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: yCIfZRnxZOH6lf8GCwP+uRFrYsjKjUhwDWzoRu7pJu2Cn5YhgKbM8DWQ8HgcjM91/CWML0lYmk9DPwxd5IWvBQ==
-length: 1925
+edSignature: 8cXZf6HIe7wJFfluPv9ee0ZLr8QuMZMN8zWJh7lY6K+ypehlySRiuOoC5Pl8Meleia9zMRp6Qh72CeKgNkGsCQ==
+length: 2459
 -->
