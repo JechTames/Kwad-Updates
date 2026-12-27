@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Kwad</title>
+    <sparkle:bundleIdentifier>com.jechtames.kwad</sparkle:bundleIdentifier>
+    <item>
+      <title>Kwad 1.0 Beta 9</title>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.0 Beta 9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <pubDate>Sun, 27 Dec 2026 07:50:46 -0000</pubDate>
+      <description xml:lang="en" sparkle:format="markdown">- **Updates are here.** Kwad checks for a new version once a day, and you can install it from inside the app.
+- Turn automatic checks off in Settings &gt; Updates.
+- The sidebar now shows at full width the first time you open Kwad on a new Mac.</description>
+      <description xml:lang="th" sparkle:format="markdown">- **เช็กอัปเดตได้แล้ว** Kwad เช็กรุ่นใหม่ให้วันละครั้ง และกดอัปเดตได้จากในแอป
+- ปิดการเช็กเองได้ใน ตั้งค่า &gt; อัปเดต
+- แถบเมนูแสดงเต็มความกว้างตั้งแต่เปิดครั้งแรกบนเครื่องใหม่</description>
+      <enclosure url="https://raw.githubusercontent.com/JechTames/Kwad-Updates/main/Kwad-9.zip" sparkle:edSignature="N7+XprH545lp+RMb3htygz2ujdqmaiYcyAU7/OCwtvAzPV9XvMEArtKfYBldRRrYp/iZw74ydGTE3HvIip7xBA==" length="2851882" type="application/octet-stream"></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: tLHZTjIklyLlDqHDw3etmvKlAfqPaAVnC5OCE2oFhrFYZ4sN8j5ujGNTD1kTJ7y0nRPWFZ4ksIMzLTbkyO9ABw==
+length: 2029
+-->
